@@ -1,0 +1,5 @@
+.env
+*.db
+reports/
+.streamlit/secrets.toml
+__pycache__/
